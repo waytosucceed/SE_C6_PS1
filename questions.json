@@ -1,0 +1,177 @@
+{
+  "heading": "SE6_Squares",
+  "topics": [
+    {
+      "heading": "Squares",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["What is the value of 12² × 2²?"],
+    "options": [
+      { "text": "324" },
+      { "text": "576" },
+      { "text": "144" },
+      { "text": "196" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which of the following is a square of an even number?"],
+    "options": [
+      { "text": "225" },
+      { "text": "121" },
+      { "text": "324" },
+      { "text": "169" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which of the following is a square of an odd number?"],
+    "options": [
+      { "text": "400" },
+      { "text": "361" },
+      { "text": "256" },
+      { "text": "144" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["What is 95²?"],
+    "options": [
+      { "text": "8925" },
+      { "text": "9225" },
+      { "text": "9125" },
+      { "text": "9025" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": ["What is the square of 106?"],
+    "options": [
+      { "text": "11236" },
+      { "text": "11136" },
+      { "text": "11225" },
+      { "text": "11325" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["What is the square of 984 using the base 1000 trick?"],
+    "options": [
+      { "text": "968256" },
+      { "text": "968196" },
+      { "text": "972196" },
+      { "text": "966196" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["What is the square of 1013?"],
+    "options": [
+      { "text": "1026049" },
+      { "text": "1024049" },
+      { "text": "1022049" },
+      { "text": "1026169" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": ["Which pair of perfect squares sum up to 50?"],
+    "options": [
+      { "text": "9 and 41" },
+      { "text": "25 and 25" },
+      { "text": "36 and 9" },
+      { "text": "49 and 2" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Without adding, find the sum of the first 8 odd numbers."],
+    "options": [
+      { "text": "49" },
+      { "text": "64" },
+      { "text": "81" },
+      { "text": "100" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["Without adding, find the sum of the first 10 odd numbers."],
+    "options": [
+      { "text": "49" },
+      { "text": "64" },
+      { "text": "81" },
+      { "text": "100" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": ["Which of the following pairs are perfect squares that sum up to 289?"],
+    "options": [
+      { "text": "144 and 121" },
+      { "text": "169 and 100" },
+      { "text": "196 and 81" },
+      { "text": "225 and 64" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": ["Without adding, find the sum of the first 25 odd numbers."],
+    "options": [
+      { "text": "625" },
+      { "text": "255" },
+      { "text": "525" },
+      { "text": "225" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["Without adding, find the sum of the first 10 odd numbers: <BR>1 + 3 + 5 + 7 + … + 19"],
+    "options": [
+      { "text": "81" },
+      { "text": "100" },
+      { "text": "121" },
+      { "text": "144" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["Total numbers between 50² and 51² = ____"],
+    "options": [
+      { "text": "98" },
+      { "text": "100" },
+      { "text": "102" },
+      { "text": "110" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": ["The greatest 2-digit number which is a perfect square is:"],
+    "options": [
+      { "text": "81" },
+      { "text": "85" },
+      { "text": "90" },
+      { "text": "99" }
+    ],
+    "answer": 0
+  }
+]
+
+
+    }
+  ]
+}
